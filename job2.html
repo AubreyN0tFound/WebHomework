@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 题目5：2分钟后跳转至山东师范大学首页 -->
+    <meta http-equiv="refresh" content="120;url=https://www.sdnu.edu.cn/">
+    <title>姓_学号后四位_job2</title>
+    <style>
+        /* 题目2样式：统一设置诗词相关格式 */
+        .poem-title {
+            font-family: "仿宋", serif;
+            font-size: 6px;
+            color: #81D8D0; /* 蒂芙尼蓝 */
+            margin: 5px 0;
+        }
+        .poem-author {
+            font-family: "隶书", serif;
+            font-size: 5px;
+            color: #EC8136; /* 爱马仕橙 */
+            margin: 3px 0;
+        }
+        .poem-content {
+            font-family: "楷体", serif;
+            font-size: 5px;
+            color: #AE2423; /* 卡地亚红 */
+            margin: 5px 0 15px 0;
+            white-space: pre-line; /* 保留诗词换行格式 */
+        }
+         /* 题目4样式：div左中右分区，确保三列均匀分布 */
+        .car-container {
+            display: flex; /* 弹性布局实现水平分区 */
+            width: 100%;
+            gap: 20px; /* 列之间间距 */
+            margin: 10px 0;
+        }
+        .car-column {
+            flex: 1; /* 三列宽度均分 */
+            padding: 10px;
+            border: 1px solid #eee; /* 可选：添加边框便于区分分区 */
+        }
+        /* 有序列表样式：匹配题目要求的标记类型 */
+        .euro-american { list-style-type: decimal; } /* 欧美系：数字 */
+        .japan-korea { list-style-type: upper-alpha; } /* 日韩系：大写字母 */
+        .domestic { list-style-type: upper-roman; } /* 国产：大写罗马字母 */
+    </style>
+</head>
+<body>
+    <!-- 题目1：六级标题输出企业信息 -->
+    <h1>沃尔玛 (Walmart)美国6120亿美元行业零售</h1>
+    <h2>亚马逊 (Amazon)美国5210亿美元行业电商与科技</h2>
+    <h3>国家电网 (State Grid)中国4870亿美元行业公用事业</h3>
+    <h4>沙特阿美 (Saudi Aramco)沙特阿拉伯4030亿美元行业石油能源</h4>
+    <h5>中国石化 (Sinopec)中国4010亿美元行业石化能源</h5>
+    <h6>中国石油 (CNPC)中国3950亿美元行业石化能源</h6>
+
+    <!-- 题目1与题目2分隔 -->
+    <p></p>
+
+    <!-- 题目2：山东诗人诗词（垂直排列，选杜甫、李清照、辛弃疾三位山东籍诗人作品） -->
+    <!-- 诗词1：杜甫《望岳》 -->
+     <pre>
+        <font size="5" color="#AE2423">
+            <h1>
+                <font color="red">
+                    山东诗人作品三首</font></h1><font size="6" face="仿宋"color="#81D8D0">
+               望岳   醉花阴·薄雾浓云愁永昼   破阵子·为陈同甫赋壮词以寄之</font><font size="5" face="隶书" color="#EC8136">
+                    杜甫                    李清照                                辛弃疾</font>
+                岱宗夫如何？齐鲁青未了。    薄雾浓云愁永昼，瑞脑销金兽。           醉里挑灯看剑，梦回吹角连营。
+                造化钟神秀，阴阳割昏晓。 佳节又重阳，玉枕纱厨，半夜凉初透。  八百里分麾下炙，五十弦翻塞外声，沙场秋点兵。
+                荡胸生曾云，决眦入归鸟。    东篱把酒黄昏后，有暗香盈袖。           马作的卢飞快，弓如霹雳弦惊。
+                会当凌绝顶，一览众山小。 莫道不销魂，帘卷西风，人比黄花瘦。  了却君王天下事，赢得生前身后名。可怜白发生！
+                </font>
+        </font>
+     </pre>
+    
+    <!-- 题目2与题目3分隔 -->
+    <p></p>
+
+    <!-- 题目3：秋天丰收食物（square水果、disc蔬菜、circle荤类） -->
+    <h3>秋天丰收的食物</h3>
+    <!-- 水果：square标记 -->
+    <h4>水果（8种）</h4>
+    <ul type="square">
+        <li>苹果</li>
+        <li>梨</li>
+        <li>葡萄</li>
+        <li>柿子</li>
+        <li>柚子</li>
+        <li>猕猴桃</li>
+        <li>石榴</li>
+        <li>山楂</li>
+    </ul>
+
+    <!-- 蔬菜：disc标记 -->
+    <h4>蔬菜（8种）</h4>
+    <ul type="disc">
+        <li>白菜</li>
+        <li>萝卜</li>
+        <li>土豆</li>
+        <li>南瓜</li>
+        <li>红薯</li>
+        <li>莲藕</li>
+        <li>秋葵</li>
+        <li>毛豆</li>
+    </ul>
+
+    <!-- 荤类：circle标记 -->
+    <h4>荤类食物（8种）</h4>
+    <ul type="circle">
+        <li>猪肉</li>
+        <li>牛肉</li>
+        <li>羊肉</li>
+        <li>鸡肉</li>
+        <li>鸭肉</li>
+        <li>鲫鱼</li>
+        <li>螃蟹</li>
+        <li>虾</li>
+    </ul>
+
+    <!-- 题目3与题目4分隔 -->
+    <p></p>
+
+    <!-- 题目4：汽车排序（欧美系数字、日韩系大写字母、国产大写罗马字母，均按价格从高到低） -->
+     <h3>按价格从高到低排列的24种汽车</h3>
+    <div class="car-container">
+        <!-- 左区：欧美系（数字标记，8种） -->
+        <div class="car-column">
+            <h4>欧美系汽车</h4>
+            <ol class="euro-american">
+                <li>兰博基尼Urus（约329万）</li>
+                <li>法拉利F8（约298万）</li>
+                <li>宾利添越（约269万）</li>
+                <li>路虎揽胜（约142万）</li>
+                <li>奔驰迈巴赫S级（约146万）</li>
+                <li>宝马7系（约82万）</li>
+                <li>奥迪A8L（约82万）</li>
+                <li>保时捷卡宴（约91万）</li>
+            </ol>
+        </div>
+
+        <!-- 中区：日韩系（大写字母标记，8种） -->
+        <div class="car-column">
+            <h4>日韩系汽车</h4>
+            <ol class="japan-korea">
+                <li>雷克萨斯LX（约130万）</li>
+                <li>丰田埃尔法（约80万，加价后）</li>
+                <li>起亚K9（约55万）</li>
+                <li>日产途乐（约50万）</li>
+                <li>现代帕里斯帝（约30万）</li>
+                <li>丰田汉兰达（约25万）</li>
+                <li>本田冠道（约22万）</li>
+                <li>马自达CX-5（约15万）</li>
+            </ol>
+        </div>
+
+        <!-- 右区：国产（大写罗马字母标记，8种） -->
+        <div class="car-column">
+            <h4>国产汽车</h4>
+            <ol class="domestic">
+                <li>红旗L5（约500万）</li>
+                <li>长城坦克800（约60万）</li>
+                <li>蔚来ES8（约49万）</li>
+                <li>理想L9（约45万）</li>
+                <li>小鹏G9（约30万）</li>
+                <li>比亚迪汉（约21万）</li>
+                <li>长安UNI-K（约15万）</li>
+                <li>吉利星越L（约13万）</li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>
